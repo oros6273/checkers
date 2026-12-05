@@ -36,9 +36,10 @@ function boardSetUp(){
   }
   for(i in boardPositions){
     if(((boardPositions[i].getYAxis() > 0 & boardPositions[i].getYAxis() < 4) || (boardPositions[i].getYAxis() > 5 & boardPositions[i].getYAxis() < 9)) & boardPositions[i].getValidCheckerPosition()){
+      const image = document.createElement("img");
+      image.src="https://oros6273.github.io/checkers/img/black-regular-cropped.png";
       buttonSection = boardPositions[i].getButtonElement();
-      buttonSection.textContent = ".";
-      buttonSection.style.fontSize = "20px";
+      buttonSection.append(image);
     }
   }
 }
